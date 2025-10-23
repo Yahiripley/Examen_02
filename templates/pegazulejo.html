@@ -1,0 +1,17 @@
+{% include "header.html" %}
+ <main>
+            <div>
+                <p>Escribe el ancho</p>
+                <input id = "input-value1" class="input-welcome" type= "number" placeholder="Medida en metros">
+                
+
+                 <p>Escribe el largo</p>
+                <input id = "input-value2" class="input-welcome" type= "number" placeholder="Medida en metros">
+                <button class="button-ok" id="btn-okR">Calcular</button>
+                
+                
+
+            </div>
+        </main>
+         <script src ="{{url_for('static', filename='js/pegazulejo.js')}}"></script>
+{% include "footer.html" %}

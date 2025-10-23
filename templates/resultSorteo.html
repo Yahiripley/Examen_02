@@ -1,0 +1,10 @@
+{% include "header.html" %}
+        <main>
+           <h1>Resultado</h1>
+           {% if resultadoSorteo %}
+            <p> Ganaste!</p>
+           {% else %}
+            <p>No ganaste...</p>
+           {% endif %}
+        </main>
+{% include "footer.html" %}
